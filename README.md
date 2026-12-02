@@ -1,4 +1,3 @@
-@'
 # Activity 7 - Simple Line Editor in C
 
 ## Project Description
@@ -15,17 +14,6 @@ Array of strings is used to store document lines.
 5. Load file
 6. Search word
 
-## Technologies
-- C Programming
-- GCC Compiler
-- VS Code
-
-## Compile
+## Compile and Run
 gcc main.c -o lineeditor.exe
-
-## Run
 .\lineeditor.exe
-
-## Team Members
-Add your team members' names here.
-'@ | Set-Content README.md
